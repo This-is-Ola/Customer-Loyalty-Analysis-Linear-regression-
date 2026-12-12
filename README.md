@@ -87,6 +87,10 @@ A multiple linear regression model was developed using all three independent var
 | Brand Awareness | 0.4532 | <0.001 |
 | Negative Publicity | -1.7301 | <0.001 |
 
+<img width="554" height="454" alt="regression 2" src="https://github.com/user-attachments/assets/a81fa690-84e2-47bc-be67-b67e6d24e17c" />
+
+
+<img width="554" height="454" alt="regression 1" src="https://github.com/user-attachments/assets/45e2422f-3d54-4b04-913e-dc8d9df0729c" />
 
 <img width="554" height="454" alt="regression 3" src="https://github.com/user-attachments/assets/a9ae445b-342f-4e98-80a6-32300dc889a3" />
 
